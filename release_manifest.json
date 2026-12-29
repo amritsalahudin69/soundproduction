@@ -1,0 +1,216 @@
+{
+  "name": "Soundproduction",
+  "version": "1.0.0",
+  "release_status": "Stable",
+  "baseline_commit": "aaa0693",
+  "hash_algorithm": "SHA-256",
+  "manifest_excludes_self": true,
+  "source_code_license": "Not specified by repository",
+  "audio_demo_license": {
+    "path": "demos/cinematic-scoring.wav",
+    "license": "CC BY 4.0",
+    "scope": "This demo only; see demos/LICENSE.md"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 197,
+      "sha256": "dfb102f0480266bbb45f20ac2ed8482d9c1e9448c68de23f2626aba8d426f649"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 244,
+      "sha256": "94498ac96d8d20c419f5b517ebb8093c0dfe98202e3cebc98055f641c3f019ae"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 9004,
+      "sha256": "153c8263b64c59a86b90d20a727ca8277becca9b247a7ba8945f0b101e27db36"
+    },
+    {
+      "path": "SKILL.md",
+      "size_bytes": 8076,
+      "sha256": "4285bb19e95cddc644a2d58d2f7acaa8d9e40d3adb7367d333e3eb85b168b3da"
+    },
+    {
+      "path": "VERSION",
+      "size_bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "size_bytes": 389,
+      "sha256": "5661df2dd44411ad9cb28933d0e6a8052ed9da183765beb441fbd95d2ba9cfb0"
+    },
+    {
+      "path": "assets/icon.svg",
+      "size_bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "path": "demos/LICENSE.md",
+      "size_bytes": 633,
+      "sha256": "85d38779b8c7264e31fcd83c9a193bbe376b12dbc14bcfd1c52fc8eb907235fe"
+    },
+    {
+      "path": "demos/cinematic-scoring.wav",
+      "size_bytes": 11520040,
+      "sha256": "914593a9df1716aa06b2be1bf47df14434483a40bf909789b504ec9a1f8a1f92"
+    },
+    {
+      "path": "references/architecture.md",
+      "size_bytes": 4115,
+      "sha256": "0d24c8cd4f00e28221500b30a69a915761cae1db7d59c84379da73fcc2a052bc"
+    },
+    {
+      "path": "references/composition.md",
+      "size_bytes": 3116,
+      "sha256": "e84b2c62535da75e3a402b16a758016318e31920bb2dd3d82cb57a1a27b017d5"
+    },
+    {
+      "path": "references/cues.md",
+      "size_bytes": 2735,
+      "sha256": "0ad828fe2ef82e3ec1ab723cdd0cf747a7334aad9361f972110025960dbb87d5"
+    },
+    {
+      "path": "references/dialogue.md",
+      "size_bytes": 4647,
+      "sha256": "d99512e4e299a044e692d952cb7f7377b23e035cd3ff08344949b7859f51cc96"
+    },
+    {
+      "path": "references/environment.md",
+      "size_bytes": 3993,
+      "sha256": "03f0714b467a01f792b213457e6e9f3ece4a43c84f3bed01adb2e970adc04268"
+    },
+    {
+      "path": "references/mastering.md",
+      "size_bytes": 3982,
+      "sha256": "89214851052b78edfac37f08cfc8df223fddd91c9ff85ebf392c0587c79fbfcd"
+    },
+    {
+      "path": "references/objects.md",
+      "size_bytes": 3797,
+      "sha256": "463cd3584fed348737d415951002d145c2d14cb0a923f06802db4cb0275b5b77"
+    },
+    {
+      "path": "references/portability.md",
+      "size_bytes": 7171,
+      "sha256": "8250a4b7d74971fe502431813c4e54196e895d188f0fe430128dece9256c95a4"
+    },
+    {
+      "path": "references/providers.md",
+      "size_bytes": 3335,
+      "sha256": "c713dee541cdfdbc2d4cec87683ea7e9263fb7a669168c6148bdfbb8765db0cb"
+    },
+    {
+      "path": "references/scoring.md",
+      "size_bytes": 1748,
+      "sha256": "e2aca52b1feb7430a1e124ebe0298479c9e58e268684dcbc1c584bb1b2072fcd"
+    },
+    {
+      "path": "references/spatial.md",
+      "size_bytes": 3517,
+      "sha256": "c1421b2c24ff869350bd6fefe7f1070f2168f7b61819081eb5678267c9a55e2d"
+    },
+    {
+      "path": "references/synthesis.md",
+      "size_bytes": 3338,
+      "sha256": "245977ebc77a9c4eaa1ed6d5eab39de282a6d600831ed12de9db3ff136a2a196"
+    },
+    {
+      "path": "scripts/audio_core.py",
+      "size_bytes": 16653,
+      "sha256": "85521eabd28f39b670ccc9495b0bba7fb3738d4d4338c670742ad2253c888579"
+    },
+    {
+      "path": "scripts/audio_dialogue.py",
+      "size_bytes": 10464,
+      "sha256": "94192d5857c27254e1e13e2feddc7a3ef6f38194554ca08315592abf1d2f3ee6"
+    },
+    {
+      "path": "scripts/audio_environment.py",
+      "size_bytes": 9151,
+      "sha256": "f25e89448136f5f1eb93fa94316a1be7f506dac49ac6eed4525e765f12811ace"
+    },
+    {
+      "path": "scripts/audio_local.py",
+      "size_bytes": 11140,
+      "sha256": "c7ddf8283c0612db532504b187fa34f258cb9962e323b8233f98933b1b9d738b"
+    },
+    {
+      "path": "scripts/audio_mastering.py",
+      "size_bytes": 10715,
+      "sha256": "1adbec3f6763e107d0d972a6af8b101e08ace0c7c5cf9c439edcb074ff1d1e76"
+    },
+    {
+      "path": "scripts/audio_objects.py",
+      "size_bytes": 11225,
+      "sha256": "43c6793407527fac214315686fd105ca3b2f092da80b29477393805680f82f73"
+    },
+    {
+      "path": "scripts/audio_score.py",
+      "size_bytes": 12753,
+      "sha256": "f4c6c35386e9ae5ee8315a610373a989a9add8ce44a59bae0de128926c33d843"
+    },
+    {
+      "path": "scripts/audio_spatial.py",
+      "size_bytes": 10332,
+      "sha256": "624d4e628ab8e12f3c46bea0b6e340d6f290f474ae73f6af44d9f8b3c5054798"
+    },
+    {
+      "path": "scripts/audio_synthesis.py",
+      "size_bytes": 8531,
+      "sha256": "6a3d4e1b1a2c19352fa42b61f7982f328d35780dfce60ccceb5681d0b5daf87e"
+    },
+    {
+      "path": "scripts/setup_runtime.py",
+      "size_bytes": 3138,
+      "sha256": "03e4f5580d9446aee31b816a4b89c833d6faf45e1fd60b3985e5daf32d3f123e"
+    },
+    {
+      "path": "scripts/test_dialogue.py",
+      "size_bytes": 4288,
+      "sha256": "3891b22c89d45ce0c4713a1631e0e583a0e77ff4e4662d094458a642862c107c"
+    },
+    {
+      "path": "scripts/test_environment.py",
+      "size_bytes": 5294,
+      "sha256": "00c8966c1f82130811fcbfe25176dd415e891006e3a5128e7a67292b955e213d"
+    },
+    {
+      "path": "scripts/test_local.py",
+      "size_bytes": 2711,
+      "sha256": "d40750be28ef5a02fe3976d2252878a69c189aaafc3cebb1894e8160bcce5ebe"
+    },
+    {
+      "path": "scripts/test_mastering.py",
+      "size_bytes": 4217,
+      "sha256": "52aed562b15cce4411efa8cc254a18822201d72f6ec99a0b1a234b762410b881"
+    },
+    {
+      "path": "scripts/test_objects.py",
+      "size_bytes": 5096,
+      "sha256": "8953ecc8fefcc0833140cc7d1fc35212565f31ce691757e12c0355acbdd35bee"
+    },
+    {
+      "path": "scripts/test_score.py",
+      "size_bytes": 4623,
+      "sha256": "bb82ee7485267e3de166328eb66ee3f88d6dcabb8bf748db7bd09d70167be53d"
+    },
+    {
+      "path": "scripts/test_spatial.py",
+      "size_bytes": 3764,
+      "sha256": "ef4d29107f21e2e514aef60b1b62a72e1b41968aa3f5c7e9b4c8bdac0e23dc85"
+    },
+    {
+      "path": "scripts/test_synthesis.py",
+      "size_bytes": 4344,
+      "sha256": "745b834c9bd8d55c0c9c629b7f30904a61f740f0b0c87e7af7a7e0512dea9b6e"
+    },
+    {
+      "path": "scripts/voicepacks.json",
+      "size_bytes": 5719,
+      "sha256": "77ecdeeb537db047b9a496fd380c5b2c67bfc81b6e53c89fb2c7c6e08c3fdc5d"
+    }
+  ]
+}

@@ -3,7 +3,9 @@ name: soundproduction
 description: Independent audio creation, analysis and processing for films, animation, games, simulations and standalone soundtracks. Use for cinematic scoring, sound design, procedural SFX, ambience, dialogue or voice-over, parameter-driven synthesis, procedural object audio, spectral analysis, spatial audio, cue timing, stem mixing, soundtrack export and synchronization to an existing video or scene-production timeline.
 ---
 
-# Soundproduction v0.8.1 — portability reconciliation
+# Soundproduction v1.0.0 Stable
+
+Independent audio engine release. Provider adapters are optional; the core does not require an AI vendor, hosted audio generator, or visual-production skill.
 
 Own audio intent, cues, sound assets, stems, mix and deliverables. Do not own visual geometry, camera, character motion or the production clock. Operate independently from TSAVSkill, EXVIDSkill, VIDSOFT, VISUALFX and Blender; accept their approved timeline/events as inputs, never require them.
 
