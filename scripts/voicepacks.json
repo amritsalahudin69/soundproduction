@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "upstream_revision": "c779b243504780560121eb5200f135b4830e6603",
+  "voices": {
+    "en_US-lessac-medium": {
+      "language": "en_US",
+      "speakers": 1,
+      "research_only": true,
+      "license_note": "Lessac Blizzard 2013 dataset research-only; commercial use not cleared.",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/c779b243504780560121eb5200f135b4830e6603/en/en_US/lessac/medium/MODEL_CARD",
+      "files": [
+        {
+          "name": "en_US-lessac-medium.onnx",
+          "size": 63201294,
+          "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/lessac/medium/en_US-lessac-medium.onnx"
+        },
+        {
+          "name": "en_US-lessac-medium.onnx.json",
+          "size": 4885,
+          "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json"
+        }
+      ]
+    },
+    "en_US-ryan-medium": {
+      "language": "en_US",
+      "speakers": 1,
+      "research_only": true,
+      "license_note": "Dataset CC BY-NC-SA 4.0; Lessac base; commercial use not cleared.",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/c779b243504780560121eb5200f135b4830e6603/en/en_US/ryan/medium/MODEL_CARD",
+      "files": [
+        {
+          "name": "en_US-ryan-medium.onnx",
+          "size": 63201294,
+          "sha256": "abf4c274862564ed647ba0d2c47f8ee7c9b717d27bdad9219100eb310db4047a",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/ryan/medium/en_US-ryan-medium.onnx"
+        },
+        {
+          "name": "en_US-ryan-medium.onnx.json",
+          "size": 4883,
+          "sha256": "44034c056cb15681b2ad494307c7f3f2e4499d1253c700c711fa0a4607ffe78d",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json"
+        }
+      ]
+    },
+    "en_US-libritts_r-medium": {
+      "language": "en_US",
+      "speakers": 904,
+      "research_only": true,
+      "license_note": "LibriTTS-R dataset CC BY 4.0; pinned model card states Lessac base; commercial use not cleared.",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/c779b243504780560121eb5200f135b4830e6603/en/en_US/libritts_r/medium/MODEL_CARD",
+      "files": [
+        {
+          "name": "en_US-libritts_r-medium.onnx",
+          "size": 78580914,
+          "sha256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/libritts_r/medium/en_US-libritts_r-medium.onnx"
+        },
+        {
+          "name": "en_US-libritts_r-medium.onnx.json",
+          "size": 20123,
+          "sha256": "b471dc60d2d8335e819c393d196d6fbf792817f40051257b269878505bc9afb3",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/libritts_r/medium/en_US-libritts_r-medium.onnx.json"
+        }
+      ]
+    },
+    "id_ID-news_tts-medium": {
+      "language": "id_ID",
+      "speakers": 1,
+      "research_only": true,
+      "license_note": "Public current card reports CC BY-NC-SA 4.0 dataset; pinned card is mislabeled Malayalam, config is Indonesian; provenance/rights unresolved. Private exploratory proof only.",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/c779b243504780560121eb5200f135b4830e6603/id/id_ID/news_tts/medium/MODEL_CARD",
+      "files": [
+        {
+          "name": "id_ID-news_tts-medium.onnx",
+          "size": 62950044,
+          "sha256": "ed8f02aa593f7af6b19acbdb8142e0da0dd72f46194eb33d38e0eb10a52597e8",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx"
+        },
+        {
+          "name": "id_ID-news_tts-medium.onnx.json",
+          "size": 5050,
+          "sha256": "1ef677072668a5e172e0759b1d3871f129009d1167f093325a17607f7add5ad7",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx.json"
+        }
+      ]
+    },
+    "en_US-ljspeech-medium": {
+      "language": "en_US",
+      "speakers": 1,
+      "research_only": false,
+      "license_note": "Pinned card: public-domain LJ Speech recordings; trained from scratch. Caller must confirm model and intended use rights; no commercial certification.",
+      "model_card": "https://huggingface.co/rhasspy/piper-voices/blob/c779b243504780560121eb5200f135b4830e6603/en/en_US/ljspeech/medium/MODEL_CARD",
+      "files": [
+        {
+          "name": "en_US-ljspeech-medium.onnx",
+          "size": 63531379,
+          "sha256": "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx"
+        },
+        {
+          "name": "en_US-ljspeech-medium.onnx.json",
+          "size": 4972,
+          "sha256": "141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860",
+          "url": "https://huggingface.co/rhasspy/piper-voices/resolve/c779b243504780560121eb5200f135b4830e6603/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx.json"
+        }
+      ]
+    }
+  }
+}

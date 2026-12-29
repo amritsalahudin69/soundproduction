@@ -1,0 +1,14 @@
+interface:
+  display_name: Soundproduction
+  short_description: Audio synthesis, scoring, analysis and mixing
+  default_prompt: Use $soundproduction to create custom audio, sound effects, scoring,
+    and an accurate synchronized mix.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
